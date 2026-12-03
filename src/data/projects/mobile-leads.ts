@@ -8,7 +8,7 @@ export const mobileLeads: Project = {
     "Versão mobile do gerenciador de leads imobiliários, desenvolvida de forma nativa em React Native com a lib gluestack UI. A aplicação integra aplicações separadas (front-end e back-end), mantendo o back-end da versão web (Java com Spring Boot, PostgreSQL), contando com a adição de um algoritmo em Python, para análise de temperatura de leads e, futuramente, geração de insights sobre o cliente. Diferente da primeira versão, que era direcionada a uma imobiliária específica, esta versão foi planejada como uma aplicação multiusuário, pois o negócio com a primeira versão para a imobiliária que era o cliente não foi pra frente.",
   stack: ["React Native", "gluestack UI", "Java", "Spring Boot", "PostgreSQL", "AWS"],
   links: {
-    github: "https://github.com/100esperanca/mobile-leads",
+    frontend: "https://github.com/100esperanca/mobile-leads",
     backend: "https://github.com/100esperanca/backend-leads",
   },
   capitulo: "5º Semestre · Projeto Interdisciplinar",
