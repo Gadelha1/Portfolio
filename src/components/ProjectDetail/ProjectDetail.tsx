@@ -96,6 +96,18 @@ export function ProjectDetail({ project }: { project: Project }) {
               <span className="sr-only">(abre em nova aba)</span>
             </a>
           )}
+          {project.links.frontend && (
+            <a
+              href={project.links.frontend}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-github"
+            >
+              <img src={`${import.meta.env.BASE_URL}icons/github.svg`} alt="" />
+              Front-end
+              <span className="sr-only">(abre em nova aba)</span>
+            </a>
+          )}
           {project.links.backend && (
             <a
               href={project.links.backend}
